@@ -1,1 +1,26 @@
 Welcome to the CacheBoxTest wiki!
+
+How to use spring cache in beautifull!
+
+* spring prototype bean cache
+* spring @Cachble
+* spring EhCacheCacheManager
+* spring GuavaCacheManager
+* custom CacheManager - RefreshableCacheManager
+* custom GuavaCache - ClusterCache
+
+Requirement
+
+* java 1.8
+* gradle
+* lombok
+
+Quick Start
+
+1. clone 
+2. setting lombok
+3. gradle build 
+4. spring bootrun!!!
+5. browsing localhost:8080/
+6. top right test start button
+
