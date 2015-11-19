@@ -24,3 +24,5 @@ Quick Start
 5. browsing localhost:8080/
 6. top right test start button
 
+![](https://drive.google.com/file/d/0B3-s486wUzVDWC1kaTd3NUF5VFE/view?usp=sharing)
+![](https://drive.google.com/file/d/0B3-s486wUzVDbnpkWWJ6Sm9OeE0/view?usp=sharing)
