@@ -25,3 +25,4 @@ Quick Start
 6. top right test start button
 
 ![](https://github.com/juyoec/CacheBoxTest/blob/master/src/main/webapp/resource/image/cachetype1.png?raw=true)
+![](https://github.com/juyoec/CacheBoxTest/blob/master/src/main/webapp/resource/image/cachetype2.png?raw=true)
