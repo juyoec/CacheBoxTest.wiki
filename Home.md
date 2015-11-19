@@ -24,5 +24,5 @@ Quick Start
 5. browsing localhost:8080/
 6. top right test start button
 
-![](https://drive.google.com/file/d/0B3-s486wUzVDWC1kaTd3NUF5VFE/view?usp=sharing)
-![](https://drive.google.com/file/d/0B3-s486wUzVDbnpkWWJ6Sm9OeE0/view?usp=sharing)
+![](https://www.dropbox.com/s/wgexsgnp81ntodq/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-11-20%20%EC%98%A4%EC%A0%84%2012.50.08.png?dl=0)
+![](https://www.dropbox.com/s/j6waspoi44fi0gf/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-11-20%20%EC%98%A4%EC%A0%84%2012.50.19.png?dl=0)
