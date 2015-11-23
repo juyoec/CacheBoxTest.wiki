@@ -3,7 +3,7 @@ Welcome to the CacheBoxTest wiki!
 How to use spring cache in beautifull!
 
 * spring prototype bean cache
-* spring @Cachble
+* spring @Cacheable
 * spring EhCacheCacheManager
 * spring GuavaCacheManager
 * custom CacheManager - RefreshableCacheManager
