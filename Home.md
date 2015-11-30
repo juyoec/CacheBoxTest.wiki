@@ -2,6 +2,7 @@ Welcome to the CacheBoxTest wiki!
 
 How to use spring cache in beautifull!
 
+* no dead time!!
 * spring prototype bean cache
 * spring @Cacheable
 * spring EhCacheCacheManager
