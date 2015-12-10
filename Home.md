@@ -18,7 +18,7 @@ Requirement
 
 Quick Start
 
-1. clone 
+1. clone https://github.com/juyoec/CacheBoxTest.wiki.git
 2. setting lombok
 3. gradle build 
 4. spring bootrun!!!
